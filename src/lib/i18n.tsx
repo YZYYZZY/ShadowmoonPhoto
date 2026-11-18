@@ -41,6 +41,16 @@ const PHOTO_EN: Dict = {
   "失败": "Failed",
   "完成": "Done",
   "预览模式：需要桌面外壳才能打开本地图片": "Preview mode: opening local images needs the desktop shell",
+  "适配方式": "Fit mode",
+  "适应": "Fit",
+  "填充": "Fill",
+  "幻灯片间隔": "Slideshow interval",
+  "排序": "Sort",
+  "名称": "Name",
+  "时间": "Date",
+  "复制路径": "Copy path",
+  "已复制路径": "Path copied",
+  "复制失败": "Copy failed",
 };
 
 const EN: Dict = { ...COMMON_EN, ...PHOTO_EN };

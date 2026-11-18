@@ -1,6 +1,6 @@
 [package]
 name = "shadowmoon-photo"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shadowmoon Photo"
 authors = ["Shadowmoon"]
 edition = "2021"

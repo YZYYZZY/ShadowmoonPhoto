@@ -238,3 +238,78 @@ body {
 ::-webkit-scrollbar { width: 8px; height: 8px; }
 ::-webkit-scrollbar-thumb { background: var(--sm-line-strong); border-radius: 4px; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+/* ============================================================
+   v0.2：适配方式 / 排序 / 大目录胶片条
+   ============================================================ */
+
+/* 适配方式三档 */
+.photo.fill {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+}
+
+.photo.actual {
+  max-width: none;
+  max-height: none;
+}
+
+/* 分段控件（顶栏适配 / 底部排序共用） */
+.seg {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--sm-line-strong);
+  border-radius: var(--sm-r-control);
+  overflow: hidden;
+  flex: none;
+}
+
+.seg button {
+  height: 22px;
+  padding: 0 9px;
+  border: 0;
+  border-right: 1px solid var(--sm-line-strong);
+  background: transparent;
+  color: var(--sm-fg-3);
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background var(--sm-dur-hover) var(--sm-ease), color var(--sm-dur-hover) var(--sm-ease);
+}
+
+.seg button:last-child { border-right: 0; }
+.seg button:hover { color: var(--sm-fg); background: var(--sm-hover-2); }
+.seg button.on { color: var(--sm-gold); background: var(--sm-gold-a08); }
+.seg button:focus-visible { outline: 1px solid var(--sm-gold); outline-offset: -1px; }
+
+/* 胶片条被截断时的计数标记 */
+.strip-more {
+  flex: none;
+  align-self: center;
+  padding: 0 5px;
+  font-size: 9px;
+  color: var(--sm-fg-3);
+  border: 1px dashed var(--sm-line-strong);
+  border-radius: 2px;
+  line-height: 18px;
+}
+
+/* 信息卡底部按钮：竖排整行，长文案不换行 */
+.info-actions { display: grid; gap: 5px; margin-top: 2px; }
+.info-actions .btn {
+  width: 100%;
+  height: 24px;
+  border-color: var(--sm-line-strong);
+  font-size: 10px;
+  padding: 0 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 信息按钮激活态 */
+.toggle.on { color: var(--sm-gold); border-color: var(--sm-gold-line); background: var(--sm-gold-a04); }
